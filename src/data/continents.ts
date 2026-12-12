@@ -54,6 +54,7 @@ export const CONTINENTS: Record<string, Continent> = {
   "GB-SCT": "Europe",
   "GB-WLS": "Europe",
   GR: "Europe",
+  GT: "North America",
   HR: "Europe",
   IE: "Europe",
   IT: "Europe",
