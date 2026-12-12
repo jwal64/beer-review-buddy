@@ -725,6 +725,10 @@
   ],
   "kept": [
     {
+      "beer": "Famosa",
+      "file": "logos/famosa.webp"
+    },
+    {
       "beer": "Amstel Light",
       "file": "logos/amstel-light.webp"
     },

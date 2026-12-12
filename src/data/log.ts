@@ -30,8 +30,8 @@ import type {
   WantToTry,
 } from "./log-types.ts";
 
-export const FLAGS: Record<string, string> = {AR:"🇦🇷",AT:"🇦🇹",AU:"🇦🇺",BE:"🇧🇪",BG:"🇧🇬",BR:"🇧🇷",CA:"🇨🇦",CN:"🇨🇳",CO:"🇨🇴",CU:"🇨🇺",CZ:"🇨🇿",DE:"🇩🇪",DK:"🇩🇰",DO:"🇩🇴",EE:"🇪🇪",ES:"🇪🇸",FI:"🇫🇮",FR:"🇫🇷",GB:"🇬🇧","GB-ENG":"🏴󠁧󠁢󠁥󠁮󠁧󠁿","GB-NIR":"🇬🇧","GB-SCT":"🏴󠁧󠁢󠁳󠁣󠁴󠁿","GB-WLS":"🏴󠁧󠁢󠁷󠁬󠁳󠁿",GR:"🇬🇷",HR:"🇭🇷",IE:"🇮🇪",IT:"🇮🇹",JM:"🇯🇲",JP:"🇯🇵",KR:"🇰🇷",LB:"🇱🇧",ME:"🇲🇪",MX:"🇲🇽",NL:"🇳🇱",NO:"🇳🇴",NZ:"🇳🇿",PE:"🇵🇪",PL:"🇵🇱",PR:"🇵🇷",PT:"🇵🇹",RO:"🇷🇴",SE:"🇸🇪",SG:"🇸🇬",SI:"🇸🇮",TH:"🇹🇭",TR:"🇹🇷",UA:"🇺🇦",US:"🇺🇸",ZA:"🇿🇦"};
-export const CNAMES: Record<string, string> = {AR:"Argentina",AT:"Austria",AU:"Australia",BE:"Belgium",BG:"Bulgaria",BR:"Brazil",CA:"Canada",CN:"China",CO:"Colombia",CU:"Cuba",CZ:"Czech Republic",DE:"Germany",DK:"Denmark",DO:"Dominican Republic",EE:"Estonia",ES:"Spain",FI:"Finland",FR:"France",GB:"Great Britain","GB-ENG":"England","GB-NIR":"Northern Ireland","GB-SCT":"Scotland","GB-WLS":"Wales",GR:"Greece",HR:"Croatia",IE:"Ireland",IT:"Italy",JM:"Jamaica",JP:"Japan",KR:"South Korea",LB:"Lebanon",ME:"Montenegro",MX:"Mexico",NL:"Netherlands",NO:"Norway",NZ:"New Zealand",PE:"Peru",PL:"Poland",PR:"Puerto Rico",PT:"Portugal",RO:"Romania",SE:"Sweden",SG:"Singapore",SI:"Slovenia",TH:"Thailand",TR:"Turkey",UA:"Ukraine",US:"USA",ZA:"South Africa"};
+export const FLAGS: Record<string, string> = {AR:"🇦🇷",AT:"🇦🇹",AU:"🇦🇺",BE:"🇧🇪",BG:"🇧🇬",BR:"🇧🇷",CA:"🇨🇦",CN:"🇨🇳",CO:"🇨🇴",CU:"🇨🇺",CZ:"🇨🇿",DE:"🇩🇪",DK:"🇩🇰",DO:"🇩🇴",EE:"🇪🇪",ES:"🇪🇸",FI:"🇫🇮",FR:"🇫🇷",GT:"🇬🇹",GB:"🇬🇧","GB-ENG":"🏴󠁧󠁢󠁥󠁮󠁧󠁿","GB-NIR":"🇬🇧","GB-SCT":"🏴󠁧󠁢󠁳󠁣󠁴󠁿","GB-WLS":"🏴󠁧󠁢󠁷󠁬󠁳󠁿",GR:"🇬🇷",HR:"🇭🇷",IE:"🇮🇪",IT:"🇮🇹",JM:"🇯🇲",JP:"🇯🇵",KR:"🇰🇷",LB:"🇱🇧",ME:"🇲🇪",MX:"🇲🇽",NL:"🇳🇱",NO:"🇳🇴",NZ:"🇳🇿",PE:"🇵🇪",PL:"🇵🇱",PR:"🇵🇷",PT:"🇵🇹",RO:"🇷🇴",SE:"🇸🇪",SG:"🇸🇬",SI:"🇸🇮",TH:"🇹🇭",TR:"🇹🇷",UA:"🇺🇦",US:"🇺🇸",ZA:"🇿🇦"};
+export const CNAMES: Record<string, string> = {AR:"Argentina",AT:"Austria",AU:"Australia",BE:"Belgium",BG:"Bulgaria",BR:"Brazil",CA:"Canada",CN:"China",CO:"Colombia",CU:"Cuba",CZ:"Czech Republic",DE:"Germany",DK:"Denmark",DO:"Dominican Republic",EE:"Estonia",ES:"Spain",FI:"Finland",FR:"France",GB:"Great Britain","GB-ENG":"England","GB-NIR":"Northern Ireland","GB-SCT":"Scotland","GB-WLS":"Wales",GR:"Greece",GT:"Guatemala",HR:"Croatia",IE:"Ireland",IT:"Italy",JM:"Jamaica",JP:"Japan",KR:"South Korea",LB:"Lebanon",ME:"Montenegro",MX:"Mexico",NL:"Netherlands",NO:"Norway",NZ:"New Zealand",PE:"Peru",PL:"Poland",PR:"Puerto Rico",PT:"Portugal",RO:"Romania",SE:"Sweden",SG:"Singapore",SI:"Slovenia",TH:"Thailand",TR:"Turkey",UA:"Ukraine",US:"USA",ZA:"South Africa"};
 
 // ── REVIEWS — one entry per pour, in the order they were drunk
 export const beers: Review[] = [
@@ -148,6 +148,8 @@ export const beers: Review[] = [
   {beer:"Yuengling Traditional Lager",          style:"Lager",          origin:"US",    abv:4.4,method:"Draft", city:"New York",       region:"New York",            country:"USA",        cc:"US",rating:2.25,isNew:true, month:"Nov",monthN:11,year:2026},
   {beer:"High Life",                            style:"Lager",          origin:"US",    abv:4.6,method:"Bottle",city:"New York",       region:"New York",            country:"USA",        cc:"US",rating:2.25,isNew:true, month:"Nov",monthN:11,year:2026},
   {beer:"Murphy's Irish Stout",                 style:"Stout",          origin:"IE",    abv:4.0,method:"Can",   city:"New Rochelle",   region:"New York",            country:"USA",        cc:"US",rating:4.00,isNew:true, month:"Nov",monthN:11,year:2026},
+  // DEC 2026
+  {beer:"Famosa",                              style:"Lager",          origin:"GT",    abv:5.0,method:"Bottle",city:"New Rochelle",   region:"New York",            country:"USA",        cc:"US",rating:4.00,isNew:true, month:"Dec",monthN:12,year:2026},
 ];
 
 // ── CONSUMPTION LOCATIONS — every city a review was logged in
@@ -266,6 +268,7 @@ export const breweries: Brewery[] = [
   {name:"Labatt Brewing Company", location:"London, Ontario", country:"Canada", cc:"CA", lang:"en", beers:"Labatt Blue", lat:42.9811, lng:-81.2420, ratings:[3.50]},
   {name:"Kiuchi Brewery",                    location:"Naka, Ibaraki",                           country:"Japan",             cc:"JP",    lang:"ja",beers:"Hitachino Nest White Ale",                                  nativeName:"常陸野ネスト ホワイトエール", lat:36.4686,lng:140.4681, ratings:[5.00]},
   {name:"Holsten-Brauerei", location:"Hamburg, Hamburg", country:"Germany", cc:"DE", lang:"de", beers:"Duckstein Weizen", lat:53.4790, lng:9.9110, ratings:[4.75]},
+  {name:"Cervecería Centro Americana",        location:"Guatemala City, Guatemala",               country:"Guatemala",         cc:"GT",    lang:"es",beers:"Famosa",                                                                                   lat:14.6573,lng:-90.5107, ratings:[4.00],nativeName:"Gallo"},
 ];
 
 // ══════════════════════════════════════════════════════════════
@@ -414,6 +417,7 @@ export const BRAND_DOMAINS: Record<string, BrandDomain> = {
 "Nikšićko Pivo":"niksickopivo.com",
 "Ciuc Premium":"ciuc.ro",
 "Laško Zlatorog":"lasko.eu",
+"Famosa":["cervezagallo.com.gt","gallo.com.gt"],
 };
 
 // ══════════════════════════════════════════════════════════════
@@ -563,6 +567,7 @@ export const BRAND_LOGOS: Record<string, string> = {
 "Yuengling Traditional Lager":"logos/yuengling-traditional-lager.webp",
 "Zagorka":"logos/zagorka.webp",
 "Żywiec":"logos/zywiec.webp",
+"Famosa":"logos/famosa.webp",
 };
 
 // ══════════════════════════════════════════════════════════════
@@ -678,6 +683,7 @@ export const BEER_FACTS: Record<string, BeerFacts> = {
 "Weihenstephaner Hefeweissbier":{sub:"Hefeweizen",color:"Gold",body:"Medium",ibu:null,cal:null,adjuncts:[]},
 "Wrench":{sub:"New England IPA",color:"Gold",body:"Medium",ibu:null,cal:null,adjuncts:[]},
 "Żywiec":{sub:"International Pale Lager",color:"Gold",body:"Medium",ibu:null,cal:null,adjuncts:[]},
+"Famosa":{sub:"International Pale Lager",color:"Gold",body:"Light",ibu:null,cal:null,adjuncts:["corn","sugar"]},
 };
 
 // ══════════════════════════════════════════════════════════════
